@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 
@@ -22,6 +23,18 @@
     ARTIK | جشنواره ملی علمی، مهارتی و نوآوری نوجوانان ایران
   </title>
 
+  <!-- ARTIK FAVICON -->
+  <link
+    rel="icon"
+    type="image/png"
+    href="assets/images/branding/favicon.png"
+  >
+
+  <link
+    rel="apple-touch-icon"
+    href="assets/images/branding/favicon.png"
+  >
+
   <!-- Fonts -->
   <link
     href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap"
@@ -41,7 +54,6 @@
     ========================================================= */
 
     :root {
-
       --bg: #020705;
       --bg2: #04120d;
       --panel: #071912;
@@ -62,13 +74,10 @@
       --border: rgba(215,173,69,.28);
       --border-green: rgba(12,164,111,.34);
 
-      --shadow:
-        0 25px 70px rgba(0,0,0,.45);
+      --shadow: 0 25px 70px rgba(0,0,0,.45);
 
       --radius: 20px;
-
     }
-
 
     /* =========================================================
        RESET
@@ -85,7 +94,6 @@
     }
 
     body {
-
       font-family: "Vazirmatn", sans-serif;
 
       background:
@@ -97,21 +105,14 @@
         var(--bg);
 
       color: var(--white);
-
       line-height: 1.8;
-
       overflow-x: hidden;
-
     }
 
     body::before {
-
       content: "";
-
       position: fixed;
-
       inset: 0;
-
       pointer-events: none;
 
       background-image:
@@ -121,11 +122,8 @@
         );
 
       background-size: 45px 45px;
-
       opacity: .22;
-
       z-index: -1;
-
     }
 
     a {
@@ -137,34 +135,25 @@
       font-family: inherit;
     }
 
-
     /* =========================================================
        CONTAINER
     ========================================================= */
 
     .container {
-
       width: min(1180px, calc(100% - 40px));
-
       margin: auto;
-
     }
-
 
     /* =========================================================
        TOP NAV
     ========================================================= */
 
     header {
-
       position: fixed;
-
       top: 0;
       right: 0;
       left: 0;
-
       z-index: 1000;
-
       height: 78px;
 
       background:
@@ -175,59 +164,34 @@
           rgba(1,7,5,.96)
         );
 
-      border-bottom:
-        1px solid rgba(215,173,69,.18);
-
+      border-bottom: 1px solid rgba(215,173,69,.18);
       backdrop-filter: blur(20px);
-
     }
-
 
     .nav {
-
       height: 78px;
-
       display: flex;
-
       align-items: center;
-
       justify-content: space-between;
-
       gap: 25px;
-
     }
-
 
     .brand {
-
       display: flex;
-
       align-items: center;
-
       gap: 12px;
-
       min-width: 180px;
-
     }
 
-
     .brand-logo {
-
       width: 48px;
       height: 48px;
-
       border: 1px solid var(--gold);
-
       border-radius: 14px;
-
       display: grid;
-
       place-items: center;
-
       color: var(--gold-light);
-
       font-size: 23px;
-
       font-weight: 900;
 
       background:
@@ -240,199 +204,121 @@
       box-shadow:
         inset 0 0 20px rgba(215,173,69,.06),
         0 0 20px rgba(215,173,69,.04);
-
     }
 
+    /* ARTIK REAL LOGO */
+    .brand-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      padding: 5px;
+      display: block;
+    }
 
     .brand-text strong {
-
       display: block;
-
       font-size: 18px;
-
       letter-spacing: 3px;
-
       color: var(--gold-light);
-
     }
-
 
     .brand-text span {
-
       display: block;
-
       color: var(--muted2);
-
       font-size: 9px;
-
       margin-top: -4px;
-
     }
-
 
     .nav-links {
-
       display: flex;
-
       align-items: center;
-
       gap: 25px;
-
       font-size: 12px;
-
       color: #c9d2cd;
-
     }
-
 
     .nav-links a {
-
       position: relative;
-
       padding: 27px 0;
-
       transition: .25s;
-
     }
-
 
     .nav-links a::after {
-
       content: "";
-
       position: absolute;
-
       bottom: 15px;
-
       right: 0;
-
       width: 0;
-
       height: 2px;
-
       background: var(--gold);
-
       transition: .25s;
-
     }
-
 
     .nav-links a:hover,
     .nav-links a.active {
-
       color: var(--gold-light);
-
     }
-
 
     .nav-links a:hover::after,
     .nav-links a.active::after {
-
       width: 100%;
-
     }
-
 
     .nav-actions {
-
       display: flex;
-
       align-items: center;
-
       gap: 10px;
-
     }
-
 
     .search {
-
       width: 180px;
-
       height: 38px;
-
       border: 1px solid rgba(12,164,111,.35);
-
       border-radius: 25px;
-
       display: flex;
-
       align-items: center;
-
       gap: 8px;
-
       padding: 0 13px;
-
       color: var(--muted2);
-
       background: rgba(255,255,255,.025);
-
       font-size: 11px;
-
     }
-
 
     .login {
-
       height: 38px;
-
       padding: 0 17px;
-
       border: 1px solid var(--gold);
-
       border-radius: 25px;
-
       display: flex;
-
       align-items: center;
-
       gap: 8px;
-
       color: var(--gold-light);
-
       font-size: 11px;
-
     }
-
 
     .mobile-menu {
-
       display: none;
-
       border: 1px solid var(--border);
-
       background: transparent;
-
       color: var(--gold-light);
-
       width: 42px;
       height: 42px;
-
       border-radius: 12px;
-
       cursor: pointer;
-
     }
-
 
     /* =========================================================
        HERO
     ========================================================= */
 
     .hero {
-
       min-height: 650px;
-
       margin-top: 78px;
-
       position: relative;
-
       overflow: hidden;
-
-      border-bottom:
-        1px solid rgba(215,173,69,.2);
+      border-bottom: 1px solid rgba(215,173,69,.2);
 
       background:
-
         linear-gradient(
           90deg,
           rgba(2,7,5,.96) 0%,
@@ -440,315 +326,175 @@
           rgba(2,7,5,.22) 65%,
           rgba(2,7,5,.65) 100%
         ),
-
-        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85");
+        url("assets/images/branding/hero-bg.jpg");
 
       background-size: cover;
-
       background-position: center;
-
     }
 
-
     .hero::before {
-
       content: "";
-
       position: absolute;
-
       inset: 0;
 
       background:
-
         radial-gradient(
           circle at 75% 45%,
           rgba(215,173,69,.15),
           transparent 25%
         ),
-
         linear-gradient(
           180deg,
           transparent,
           rgba(2,7,5,.9)
         );
-
     }
-
 
     .hero::after {
-
       content: "";
-
       position: absolute;
-
       inset: 18px;
-
       border: 1px solid rgba(215,173,69,.15);
-
       border-radius: 25px;
-
       pointer-events: none;
-
     }
-
 
     .hero-content {
-
       min-height: 650px;
-
       display: flex;
-
       align-items: center;
-
       position: relative;
-
       z-index: 2;
-
     }
-
 
     .hero-text {
-
       max-width: 630px;
-
       padding-bottom: 25px;
-
     }
-
 
     .hero-eyebrow {
-
       display: inline-flex;
-
       align-items: center;
-
       gap: 9px;
-
       color: var(--gold-light);
-
       font-size: 13px;
-
       margin-bottom: 22px;
-
     }
-
 
     .hero-eyebrow::before {
-
       content: "";
-
       width: 35px;
-
       height: 1px;
-
       background: var(--gold);
-
     }
-
 
     .hero h1 {
-
       font-size: clamp(55px, 8vw, 105px);
-
       line-height: .95;
-
       font-weight: 900;
-
       letter-spacing: -5px;
-
       margin-bottom: 20px;
-
       color: var(--gold-light);
-
-      text-shadow:
-        0 0 35px rgba(215,173,69,.15);
-
+      text-shadow: 0 0 35px rgba(215,173,69,.15);
     }
-
 
     .hero h1 span {
-
       font-weight: 400;
-
       color: white;
-
       letter-spacing: 2px;
-
     }
-
 
     .hero-title {
-
       font-size: clamp(19px, 2.5vw, 29px);
-
       font-weight: 600;
-
       margin-bottom: 10px;
-
     }
-
 
     .hero-description {
-
       color: #c3cec8;
-
       max-width: 570px;
-
       font-size: 14px;
-
       line-height: 2.2;
-
       margin-bottom: 27px;
-
     }
-
 
     .hero-meta {
-
       display: flex;
-
       flex-wrap: wrap;
-
       gap: 20px;
-
       color: #d0d9d4;
-
       font-size: 11px;
-
       margin-bottom: 28px;
-
     }
-
 
     .hero-meta span {
-
       display: flex;
-
       align-items: center;
-
       gap: 7px;
-
     }
-
 
     .hero-meta i {
-
       color: var(--gold);
-
     }
-
 
     .btn {
-
       min-height: 45px;
-
       padding: 0 22px;
-
       display: inline-flex;
-
       align-items: center;
-
       justify-content: center;
-
       gap: 9px;
-
       border-radius: 13px;
-
       font-size: 12px;
-
       font-weight: 700;
-
       transition: .3s;
-
     }
-
 
     .btn-gold {
-
       color: #171006;
-
-      background:
-        linear-gradient(
-          135deg,
-          #f4d47c,
-          #c89e36
-        );
-
-      box-shadow:
-        0 8px 25px rgba(215,173,69,.16);
-
+      background: linear-gradient(135deg, #f4d47c, #c89e36);
+      box-shadow: 0 8px 25px rgba(215,173,69,.16);
     }
-
 
     .btn-gold:hover {
-
       transform: translateY(-3px);
-
-      box-shadow:
-        0 15px 35px rgba(215,173,69,.24);
-
+      box-shadow: 0 15px 35px rgba(215,173,69,.24);
     }
-
 
     .btn-dark {
-
       border: 1px solid var(--border-green);
-
       background: rgba(1,15,10,.5);
-
       color: var(--gold-light);
-
     }
-
 
     .btn-dark:hover {
-
       border-color: var(--gold);
-
       background: rgba(215,173,69,.05);
-
     }
-
 
     /* =========================================================
        QUICK ACCESS
     ========================================================= */
 
     .quick {
-
       margin-top: -34px;
-
       position: relative;
-
       z-index: 10;
-
     }
-
 
     .quick-grid {
-
       display: grid;
-
       grid-template-columns: repeat(8, 1fr);
-
       gap: 10px;
-
     }
 
-
     .quick-card {
-
       min-height: 125px;
-
       padding: 15px 8px;
-
-      border:
-        1px solid var(--border-green);
-
+      border: 1px solid var(--border-green);
       border-radius: 14px;
 
       background:
-
         linear-gradient(
           145deg,
           rgba(5,31,22,.97),
@@ -756,776 +502,453 @@
         );
 
       display: flex;
-
       flex-direction: column;
-
       align-items: center;
-
       justify-content: center;
-
       text-align: center;
-
       transition: .3s;
-
-      box-shadow:
-        0 12px 30px rgba(0,0,0,.2);
-
+      box-shadow: 0 12px 30px rgba(0,0,0,.2);
     }
-
 
     .quick-card:hover {
-
       transform: translateY(-6px);
-
       border-color: var(--gold);
-
-      box-shadow:
-        0 18px 35px rgba(0,0,0,.35);
-
+      box-shadow: 0 18px 35px rgba(0,0,0,.35);
     }
-
 
     .quick-card i {
-
       font-size: 22px;
-
       color: var(--gold-light);
-
       margin-bottom: 9px;
-
     }
-
 
     .quick-card strong {
-
       font-size: 12px;
-
       margin-bottom: 3px;
-
     }
-
 
     .quick-card span {
-
       font-size: 8px;
-
       color: var(--muted2);
-
     }
-
 
     .quick-card small {
-
       margin-top: 8px;
-
       width: 23px;
       height: 23px;
-
       border-radius: 50%;
-
       display: grid;
-
       place-items: center;
-
       border: 1px solid var(--border);
-
       color: var(--gold);
-
     }
-
 
     /* =========================================================
        MAIN GRID
     ========================================================= */
 
     .main-section {
-
       padding: 55px 0 30px;
-
     }
-
 
     .dashboard-grid {
-
       display: grid;
-
       grid-template-columns: 1.15fr 1fr .72fr;
-
       gap: 15px;
-
     }
 
-
     .panel {
-
       background:
-
         linear-gradient(
           145deg,
           rgba(7,29,20,.96),
           rgba(2,12,8,.96)
         );
 
-      border:
-        1px solid var(--border-green);
-
+      border: 1px solid var(--border-green);
       border-radius: 17px;
-
       overflow: hidden;
-
-      box-shadow:
-        0 15px 40px rgba(0,0,0,.2);
-
+      box-shadow: 0 15px 40px rgba(0,0,0,.2);
     }
-
 
     .panel-head {
-
       min-height: 60px;
-
       padding: 0 20px;
-
       display: flex;
-
       align-items: center;
-
       justify-content: space-between;
-
-      border-bottom:
-        1px solid rgba(255,255,255,.05);
-
+      border-bottom: 1px solid rgba(255,255,255,.05);
     }
-
 
     .panel-title {
-
       font-size: 15px;
-
       font-weight: 800;
-
     }
-
 
     .panel-title::before {
-
       content: "";
-
       display: inline-block;
-
       width: 5px;
-
       height: 18px;
-
       background: var(--gold);
-
       border-radius: 5px;
-
       margin-left: 8px;
-
       vertical-align: -3px;
-
     }
-
 
     .view-all {
-
       color: var(--gold-light);
-
       font-size: 9px;
-
       border: 1px solid var(--border);
-
       border-radius: 20px;
-
       padding: 4px 10px;
-
     }
-
 
     /* =========================================================
        FEATURED
     ========================================================= */
 
     .featured {
-
       min-height: 365px;
-
       position: relative;
 
       background:
-
         linear-gradient(
           0deg,
           rgba(2,7,5,.96),
           transparent 70%
         ),
-
         url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1200&q=85");
 
       background-size: cover;
-
       background-position: center;
-
     }
 
-
     .featured-content {
-
       position: absolute;
-
       right: 20px;
       left: 20px;
       bottom: 18px;
-
     }
-
 
     .category {
-
       display: inline-block;
-
       color: var(--gold-light);
-
       font-size: 9px;
-
       border: 1px solid var(--border);
-
       padding: 3px 9px;
-
       border-radius: 20px;
-
       margin-bottom: 8px;
-
       background: rgba(0,0,0,.25);
-
     }
-
 
     .featured h3 {
-
       font-size: 20px;
-
       margin-bottom: 7px;
-
     }
-
 
     .featured p {
-
       color: #c2ccc7;
-
       font-size: 10px;
-
       max-width: 500px;
-
     }
-
 
     /* =========================================================
        LATEST NEWS
     ========================================================= */
 
     .news-list {
-
       padding: 5px 18px 15px;
-
     }
-
 
     .news-item {
-
       min-height: 76px;
-
       display: grid;
-
       grid-template-columns: 62px 1fr 28px;
-
       align-items: center;
-
       gap: 12px;
-
-      border-bottom:
-        1px solid rgba(255,255,255,.06);
-
+      border-bottom: 1px solid rgba(255,255,255,.06);
     }
-
 
     .news-item:last-child {
-
       border-bottom: none;
-
     }
-
 
     .news-date {
-
       text-align: center;
-
       color: var(--muted2);
-
       font-size: 8px;
-
     }
-
 
     .news-date strong {
-
       display: block;
-
       color: var(--gold-light);
-
       font-size: 14px;
-
     }
-
 
     .news-text h4 {
-
       font-size: 11px;
-
       font-weight: 600;
-
       line-height: 1.8;
-
     }
-
 
     .news-text span {
-
       font-size: 8px;
-
       color: var(--muted2);
-
     }
-
 
     .news-arrow {
-
       width: 25px;
       height: 25px;
-
       border: 1px solid var(--border);
-
       border-radius: 50%;
-
       display: grid;
-
       place-items: center;
-
       color: var(--gold);
-
       font-size: 9px;
-
     }
-
 
     /* =========================================================
        SIDE CARD
     ========================================================= */
 
     .side-feature {
-
       min-height: 365px;
-
       position: relative;
-
       padding: 25px;
-
       display: flex;
-
       flex-direction: column;
-
       justify-content: flex-end;
 
       background:
-
         linear-gradient(
           0deg,
           rgba(2,8,5,.98),
           rgba(2,8,5,.1)
         ),
-
         url("https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=900&q=85");
 
       background-size: cover;
-
       background-position: center;
-
     }
-
 
     .side-feature h3 {
-
       color: var(--gold-light);
-
       font-size: 20px;
-
       margin-bottom: 7px;
-
     }
-
 
     .side-feature p {
-
       color: #c3cec8;
-
       font-size: 10px;
-
       margin-bottom: 15px;
-
     }
-
 
     /* =========================================================
        STATS STRIP
     ========================================================= */
 
     .stats {
-
       margin: 20px 0;
-
       padding: 17px 20px;
-
       display: grid;
-
       grid-template-columns: 1fr repeat(4, 1fr);
-
       align-items: center;
-
-      border:
-        1px solid rgba(215,173,69,.28);
-
+      border: 1px solid rgba(215,173,69,.28);
       border-radius: 17px;
 
       background:
-
         linear-gradient(
           90deg,
           rgba(9,30,21,.98),
           rgba(3,15,10,.98)
         );
-
     }
-
 
     .stats-brand {
-
       display: flex;
-
       align-items: center;
-
       gap: 12px;
-
     }
-
 
     .stats-brand-mark {
-
       width: 55px;
       height: 55px;
-
       display: grid;
-
       place-items: center;
-
       border-radius: 50%;
-
       border: 1px solid var(--gold);
-
       color: var(--gold-light);
-
       font-size: 23px;
-
     }
-
 
     .stats-brand strong {
-
       color: var(--gold-light);
-
       font-size: 18px;
-
     }
-
 
     .stats-brand span {
-
       display: block;
-
       font-size: 8px;
-
       color: var(--muted2);
-
     }
-
 
     .stat {
-
       text-align: center;
-
-      border-right:
-        1px solid rgba(255,255,255,.08);
-
+      border-right: 1px solid rgba(255,255,255,.08);
     }
-
 
     .stat i {
-
       color: var(--gold);
-
       font-size: 17px;
-
       display: block;
-
       margin-bottom: 2px;
-
     }
-
 
     .stat strong {
-
       display: block;
-
       color: white;
-
       font-size: 19px;
-
     }
-
 
     .stat span {
-
       color: var(--muted2);
-
       font-size: 8px;
-
     }
-
 
     /* =========================================================
        GALLERY
     ========================================================= */
 
     .gallery-layout {
-
       display: grid;
-
       grid-template-columns: 1fr .42fr;
-
       gap: 15px;
-
     }
-
 
     .gallery {
-
       padding-bottom: 15px;
-
     }
-
 
     .gallery-grid {
-
       display: grid;
-
       grid-template-columns: repeat(6, 1fr);
-
       gap: 7px;
-
       padding: 10px 15px 0;
-
     }
-
 
     .gallery-img {
-
       height: 105px;
-
       border-radius: 10px;
-
       overflow: hidden;
-
       border: 1px solid rgba(215,173,69,.18);
-
       position: relative;
-
     }
-
 
     .gallery-img img {
-
       width: 100%;
       height: 100%;
-
       object-fit: cover;
-
       transition: .4s;
-
     }
-
 
     .gallery-img:hover img {
-
       transform: scale(1.08);
-
     }
-
 
     /* =========================================================
        VIDEO
     ========================================================= */
 
     .video-card {
-
       min-height: 165px;
-
       position: relative;
-
       padding: 20px;
-
       display: flex;
-
       flex-direction: column;
-
       justify-content: flex-end;
 
       background:
-
         linear-gradient(
           0deg,
           rgba(0,0,0,.95),
           transparent
         ),
-
         url("https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=900&q=85");
 
       background-size: cover;
-
       background-position: center;
-
     }
-
 
     .play {
-
       position: absolute;
-
       top: 22px;
       right: 22px;
-
       width: 52px;
       height: 52px;
-
       border-radius: 50%;
-
       display: grid;
-
       place-items: center;
-
       border: 1px solid var(--gold);
-
       color: var(--gold-light);
-
       background: rgba(0,0,0,.35);
-
       font-size: 16px;
-
     }
-
 
     .video-card h3 {
-
       font-size: 14px;
-
       color: white;
-
     }
-
 
     .video-card p {
-
       color: var(--muted);
-
       font-size: 9px;
-
     }
-
 
     /* =========================================================
        SECTION
     ========================================================= */
 
     .section {
-
       padding: 65px 0;
-
     }
-
 
     .section-heading {
-
       display: flex;
-
       align-items: end;
-
       justify-content: space-between;
-
       margin-bottom: 25px;
-
     }
-
 
     .section-heading small {
-
       color: var(--gold);
-
       font-size: 10px;
-
     }
-
 
     .section-heading h2 {
-
       font-size: 27px;
-
       margin-top: 3px;
-
     }
-
 
     .section-heading p {
-
       color: var(--muted2);
-
       font-size: 11px;
-
       max-width: 500px;
-
     }
-
 
     /* =========================================================
        ABOUT CARDS
     ========================================================= */
 
     .about-grid {
-
       display: grid;
-
       grid-template-columns: repeat(3, 1fr);
-
       gap: 15px;
-
     }
 
-
     .about-card {
-
       padding: 28px;
-
-      border:
-        1px solid var(--border-green);
-
+      border: 1px solid var(--border-green);
       border-radius: 17px;
 
       background:
@@ -1536,297 +959,176 @@
         );
 
       transition: .3s;
-
     }
-
 
     .about-card:hover {
-
       transform: translateY(-5px);
-
       border-color: var(--gold);
-
     }
-
 
     .about-card i {
-
       color: var(--gold);
-
       font-size: 25px;
-
       margin-bottom: 15px;
-
     }
-
 
     .about-card h3 {
-
       font-size: 15px;
-
       margin-bottom: 7px;
-
     }
-
 
     .about-card p {
-
       color: var(--muted2);
-
       font-size: 11px;
-
     }
-
 
     /* =========================================================
        CTA
     ========================================================= */
 
     .cta {
-
       margin: 20px 0 70px;
-
       min-height: 240px;
-
       border-radius: 24px;
-
       border: 1px solid var(--border);
-
       position: relative;
-
       overflow: hidden;
-
       display: flex;
-
       align-items: center;
-
       padding: 40px;
 
       background:
-
         radial-gradient(
           circle at 75% 50%,
           rgba(215,173,69,.13),
           transparent 30%
         ),
-
         linear-gradient(
           135deg,
           #061b12,
           #020806
         );
-
     }
-
 
     .cta::before {
-
       content: "ARTIK";
-
       position: absolute;
-
       left: -20px;
       bottom: -80px;
-
       font-size: 180px;
-
       font-weight: 900;
-
       color: rgba(215,173,69,.025);
-
       pointer-events: none;
-
     }
-
 
     .cta-content {
-
       position: relative;
-
       z-index: 2;
-
       max-width: 700px;
-
     }
-
 
     .cta h2 {
-
       font-size: 32px;
-
       color: var(--gold-light);
-
       margin-bottom: 8px;
-
     }
-
 
     .cta p {
-
       color: var(--muted);
-
       font-size: 12px;
-
       margin-bottom: 20px;
-
     }
-
 
     /* =========================================================
        FOOTER
     ========================================================= */
 
     footer {
-
-      border-top:
-        1px solid rgba(215,173,69,.18);
+      border-top: 1px solid rgba(215,173,69,.18);
 
       background:
-
         radial-gradient(
           circle at 50% 0%,
           rgba(12,164,111,.1),
           transparent 30%
         ),
-
         #010604;
 
       padding: 40px 0 25px;
-
     }
-
 
     .footer-grid {
-
       display: grid;
-
       grid-template-columns: 1.3fr 1fr 1fr 1fr;
-
       gap: 35px;
-
       padding-bottom: 30px;
-
     }
-
 
     .footer-brand strong {
-
       color: var(--gold-light);
-
       font-size: 27px;
-
       letter-spacing: 5px;
-
     }
-
 
     .footer-brand p {
-
       color: var(--muted2);
-
       font-size: 10px;
-
       max-width: 300px;
-
       margin-top: 7px;
-
     }
-
 
     .footer-column h4 {
-
       color: white;
-
       font-size: 12px;
-
       margin-bottom: 13px;
-
     }
-
 
     .footer-column a {
-
       display: block;
-
       color: var(--muted2);
-
       font-size: 10px;
-
       margin: 7px 0;
-
       transition: .2s;
-
     }
-
 
     .footer-column a:hover {
-
       color: var(--gold-light);
-
     }
-
 
     .footer-bottom {
-
       padding-top: 20px;
-
-      border-top:
-        1px solid rgba(255,255,255,.06);
-
+      border-top: 1px solid rgba(255,255,255,.06);
       display: flex;
-
       justify-content: space-between;
-
       color: var(--muted2);
-
       font-size: 9px;
-
     }
-
 
     .socials {
-
       display: flex;
-
       gap: 8px;
-
     }
-
 
     .socials a {
-
       width: 29px;
       height: 29px;
-
-      border:
-        1px solid rgba(215,173,69,.22);
-
+      border: 1px solid rgba(215,173,69,.22);
       border-radius: 50%;
-
       display: grid;
-
       place-items: center;
-
       color: var(--muted2);
-
     }
-
 
     .socials a:hover {
-
       color: var(--gold-light);
-
       border-color: var(--gold);
-
     }
-
 
     /* =========================================================
        MOBILE
     ========================================================= */
 
     @media(max-width: 1050px) {
-
       .nav-links {
         gap: 15px;
       }
@@ -1850,43 +1152,28 @@
       .gallery-layout {
         grid-template-columns: 1fr;
       }
-
     }
 
-
     @media(max-width: 760px) {
-
       header,
       .nav {
         height: 68px;
       }
 
       .nav-links {
-
         display: none;
-
         position: absolute;
-
         top: 68px;
         right: 15px;
         left: 15px;
-
         flex-direction: column;
-
         align-items: stretch;
-
         gap: 0;
-
         padding: 12px;
-
         border-radius: 16px;
-
         background: #06140e;
-
         border: 1px solid var(--border);
-
         box-shadow: var(--shadow);
-
       }
 
       .nav-links.open {
@@ -1983,12 +1270,9 @@
       .cta h2 {
         font-size: 25px;
       }
-
     }
 
-
     @media(max-width: 430px) {
-
       .container {
         width: min(100% - 24px, 1180px);
       }
@@ -2017,16 +1301,13 @@
       .footer-grid {
         grid-template-columns: 1fr;
       }
-
     }
 
   </style>
 
 </head>
 
-
 <body>
-
 
   <!-- =========================================================
        HEADER
@@ -2036,13 +1317,14 @@
 
     <div class="container nav">
 
-      <a
-        href="index.html"
-        class="brand"
-      >
+      <a href="index.html" class="brand">
 
+        <!-- CONNECTED ARTIK LOGO -->
         <div class="brand-logo">
-          A
+          <img
+            src="assets/images/branding/artik-logo.png"
+            alt="ARTIK"
+          >
         </div>
 
         <div class="brand-text">
@@ -2057,16 +1339,9 @@
 
       </a>
 
+      <nav class="nav-links" id="navLinks">
 
-      <nav
-        class="nav-links"
-        id="navLinks"
-      >
-
-        <a
-          href="index.html"
-          class="active"
-        >
+        <a href="index.html" class="active">
           صفحه اصلی
         </a>
 
@@ -2086,7 +1361,6 @@
           منابع
         </a>
 
-        <!-- GALLERY FIX -->
         <a href="gallery.html">
           گالری
         </a>
@@ -2097,37 +1371,23 @@
 
       </nav>
 
-
       <div class="nav-actions">
 
         <div class="search">
-
           <i class="fa-solid fa-magnifying-glass"></i>
-
           جستجو در سایت...
-
         </div>
 
-
-        <a
-          href="login.html"
-          class="login"
-        >
-
+        <a href="login.html" class="login">
           <i class="fa-regular fa-user"></i>
-
           ورود / ثبت‌نام
-
         </a>
-
 
         <button
           class="mobile-menu"
           onclick="toggleMenu()"
         >
-
           <i class="fa-solid fa-bars"></i>
-
         </button>
 
       </div>
@@ -2135,7 +1395,6 @@
     </div>
 
   </header>
-
 
   <!-- =========================================================
        HERO
@@ -2150,90 +1409,53 @@
         <div class="hero-text">
 
           <div class="hero-eyebrow">
-
             به نام خدا
-
           </div>
-
 
           <h1>
-
             آرتیک
-
             <span>| ARTIK</span>
-
           </h1>
 
-
           <div class="hero-title">
-
             جشنواره ملی علمی، مهارتی و نوآوری نوجوانان ایران
-
           </div>
 
-
           <p class="hero-description">
-
             جایی که آینده، از یک استعداد آغاز می‌شود.
             بستری برای کشف استعدادها، نمایش توانمندی‌ها،
             یادگیری، شبکه‌سازی و ساختن مسیرهای تازه برای
             نوجوانان ایران.
-
           </p>
-
 
           <div class="hero-meta">
 
             <span>
-
               <i class="fa-solid fa-users"></i>
-
               ۱۲ تا ۱۹ سال
-
             </span>
 
-
             <span>
-
               <i class="fa-solid fa-location-dot"></i>
-
               منطقه‌ای / استانی / کشوری
-
             </span>
 
-
             <span>
-
               <i class="fa-regular fa-calendar"></i>
-
               نخستین دوره · ۱۴۰۵
-
             </span>
 
           </div>
 
-
           <div>
 
-            <a
-              href="events.html"
-              class="btn btn-gold"
-            >
-
+            <a href="events.html" class="btn btn-gold">
               معرفی جشنواره
-
               <i class="fa-solid fa-arrow-left"></i>
-
             </a>
 
-
-            <a
-              href="register.html"
-              class="btn btn-dark"
-            >
-
+            <a href="register.html" class="btn btn-dark">
               ثبت پروژه
-
             </a>
 
           </div>
@@ -2243,7 +1465,6 @@
       </div>
 
     </section>
-
 
     <!-- =========================================================
          QUICK ACCESS
@@ -2255,192 +1476,67 @@
 
         <div class="quick-grid">
 
-
-          <a
-            href="videos.html"
-            class="quick-card"
-          >
-
+          <a href="videos.html" class="quick-card">
             <i class="fa-regular fa-circle-play"></i>
-
-            <strong>
-              فیلم و ویدئو
-            </strong>
-
-            <span>
-              بارگذاری و تماشای آثار
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>فیلم و ویدئو</strong>
+            <span>بارگذاری و تماشای آثار</span>
+            <small>←</small>
           </a>
 
-
-          <a
-            href="articles.html"
-            class="quick-card"
-          >
-
+          <a href="articles.html" class="quick-card">
             <i class="fa-regular fa-file-lines"></i>
-
-            <strong>
-              مقاله
-            </strong>
-
-            <span>
-              مقالات و پژوهش‌ها
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>مقاله</strong>
+            <span>مقالات و پژوهش‌ها</span>
+            <small>←</small>
           </a>
 
-
-          <a
-            href="rules.html"
-            class="quick-card"
-          >
-
+          <a href="rules.html" class="quick-card">
             <i class="fa-regular fa-book-open"></i>
-
-            <strong>
-              شیوه‌نامه
-            </strong>
-
-            <span>
-              قوانین و دستورالعمل‌ها
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>شیوه‌نامه</strong>
+            <span>قوانین و دستورالعمل‌ها</span>
+            <small>←</small>
           </a>
 
-
-          <a
-            href="news.html"
-            class="quick-card"
-          >
-
+          <a href="news.html" class="quick-card">
             <i class="fa-regular fa-newspaper"></i>
-
-            <strong>
-              خبر
-            </strong>
-
-            <span>
-              اخبار و اطلاعیه‌ها
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>خبر</strong>
+            <span>اخبار و اطلاعیه‌ها</span>
+            <small>←</small>
           </a>
 
-
-          <a
-            href="events.html"
-            class="quick-card"
-          >
-
+          <a href="events.html" class="quick-card">
             <i class="fa-regular fa-calendar-days"></i>
-
-            <strong>
-              رویدادها
-            </strong>
-
-            <span>
-              جشنواره و برنامه‌ها
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>رویدادها</strong>
+            <span>جشنواره و برنامه‌ها</span>
+            <small>←</small>
           </a>
 
-
-          <!-- GALLERY FIX -->
-          <a
-            href="gallery.html"
-            class="quick-card"
-          >
-
+          <a href="gallery.html" class="quick-card">
             <i class="fa-regular fa-image"></i>
-
-            <strong>
-              گالری
-            </strong>
-
-            <span>
-              تصاویر و ویدئوها
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>گالری</strong>
+            <span>تصاویر و ویدئوها</span>
+            <small>←</small>
           </a>
 
-
-          <!-- SHOP FIX -->
-          <a
-            href="shop.html"
-            class="quick-card"
-          >
-
+          <a href="shop.html" class="quick-card">
             <i class="fa-solid fa-bag-shopping"></i>
-
-            <strong>
-              فروشگاه
-            </strong>
-
-            <span>
-              محصولات و هدایا
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>فروشگاه</strong>
+            <span>محصولات و هدایا</span>
+            <small>←</small>
           </a>
 
-
-          <!-- STORIES FIX -->
-          <a
-            href="stories.html"
-            class="quick-card"
-          >
-
+          <a href="stories.html" class="quick-card">
             <i class="fa-regular fa-compass"></i>
-
-            <strong>
-              استوری
-            </strong>
-
-            <span>
-              لحظه‌های آرتیک
-            </span>
-
-            <small>
-              ←
-            </small>
-
+            <strong>استوری</strong>
+            <span>لحظه‌های آرتیک</span>
+            <small>←</small>
           </a>
-
 
         </div>
 
       </div>
 
     </section>
-
 
     <!-- =========================================================
          MAIN DASHBOARD
@@ -2451,9 +1547,6 @@
       <div class="container">
 
         <div class="dashboard-grid">
-
-
-          <!-- FEATURED -->
 
           <article class="panel featured">
 
@@ -2474,23 +1567,14 @@
 
               <br>
 
-              <a
-                href="news.html"
-                class="btn btn-gold"
-              >
-
+              <a href="news.html" class="btn btn-gold">
                 مشاهده جزئیات
-
                 <i class="fa-solid fa-arrow-left"></i>
-
               </a>
 
             </div>
 
           </article>
-
-
-          <!-- NEWS -->
 
           <div class="panel">
 
@@ -2500,43 +1584,28 @@
                 جدیدترین اخبار
               </div>
 
-              <a
-                href="news.html"
-                class="view-all"
-              >
+              <a href="news.html" class="view-all">
                 مشاهده همه
               </a>
 
             </div>
 
-
-            <div
-              class="news-list"
-              id="news-list"
-            >
+            <div class="news-list" id="news-list">
 
               <div class="news-item">
 
                 <div class="news-date">
-
-                  <strong>
-                    ...
-                  </strong>
-
+                  <strong>...</strong>
                   در حال دریافت
-
                 </div>
 
                 <div class="news-text">
-
                   <h4>
                     در حال دریافت جدیدترین اخبار آرتیک...
                   </h4>
-
                   <span>
                     لطفاً چند لحظه صبر کنید
                   </span>
-
                 </div>
 
                 <div class="news-arrow">
@@ -2548,9 +1617,6 @@
             </div>
 
           </div>
-
-
-          <!-- SIDE FEATURE -->
 
           <article class="panel side-feature">
 
@@ -2569,22 +1635,15 @@
               شبکه‌سازی نوجوانان ایران است.
             </p>
 
-            <a
-              href="about.html"
-              class="btn btn-dark"
-            >
+            <a href="about.html" class="btn btn-dark">
               درباره آرتیک
             </a>
 
           </article>
 
-
         </div>
 
-
-        <!-- =====================================================
-             STATS
-        ===================================================== -->
+        <!-- STATS -->
 
         <div class="stats">
 
@@ -2595,92 +1654,44 @@
             </div>
 
             <div>
-
-              <strong>
-                آرتیک
-              </strong>
-
+              <strong>آرتیک</strong>
               <span>
                 فرصتی برای دیده شدن،
                 رشد و آینده‌سازی
               </span>
-
             </div>
 
           </div>
 
-
           <div class="stat">
-
             <i class="fa-solid fa-users"></i>
-
-            <strong>
-              +۵۰۰۰
-            </strong>
-
-            <span>
-              نوجوان عضو شبکه
-            </span>
-
+            <strong>+۵۰۰۰</strong>
+            <span>نوجوان عضو شبکه</span>
           </div>
 
-
           <div class="stat">
-
             <i class="fa-solid fa-trophy"></i>
-
-            <strong>
-              ۲۰
-            </strong>
-
-            <span>
-              رشته اصلی
-            </span>
-
+            <strong>۲۰</strong>
+            <span>رشته اصلی</span>
           </div>
 
-
           <div class="stat">
-
             <i class="fa-regular fa-map"></i>
-
-            <strong>
-              ۳
-            </strong>
-
-            <span>
-              سطح برگزاری
-            </span>
-
+            <strong>۳</strong>
+            <span>سطح برگزاری</span>
           </div>
 
-
           <div class="stat">
-
             <i class="fa-regular fa-calendar"></i>
-
-            <strong>
-              ۱۴۰۵
-            </strong>
-
-            <span>
-              سال نخست
-            </span>
-
+            <strong>۱۴۰۵</strong>
+            <span>سال نخست</span>
           </div>
 
         </div>
 
+        <!-- GALLERY -->
 
-        <!-- =====================================================
-             GALLERY
-        ===================================================== -->
-
-        <div
-          class="gallery-layout"
-          id="gallery"
-        >
-
+        <div class="gallery-layout" id="gallery">
 
           <div class="panel gallery">
 
@@ -2690,94 +1701,64 @@
                 گالری لحظات آرتیک
               </div>
 
-              <!-- GALLERY FIX -->
-              <a
-                href="gallery.html"
-                class="view-all"
-              >
+              <a href="gallery.html" class="view-all">
                 مشاهده همه
               </a>
 
             </div>
 
-
             <div class="gallery-grid">
 
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=500&q=80"
                   alt="رویداد"
                 >
-
               </div>
 
-
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=500&q=80"
                   alt="رویداد"
                 >
-
               </div>
 
-
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=500&q=80"
                   alt="پژوهش"
                 >
-
               </div>
 
-
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=500&q=80"
                   alt="علم"
                 >
-
               </div>
 
-
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=500&q=80"
                   alt="تکنولوژی"
                 >
-
               </div>
 
-
               <div class="gallery-img">
-
                 <img
                   src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=500&q=80"
                   alt="جشنواره"
                 >
-
               </div>
 
             </div>
 
           </div>
 
-
-          <!-- VIDEO -->
-
-          <div
-            class="panel video-card"
-            id="videos"
-          >
+          <div class="panel video-card" id="videos">
 
             <div class="play">
-
               <i class="fa-solid fa-play"></i>
-
             </div>
 
             <h3>
@@ -2791,10 +1772,7 @@
 
             <br>
 
-            <a
-              href="videos.html"
-              class="btn btn-dark"
-            >
+            <a href="videos.html" class="btn btn-dark">
               مشاهده کنید
             </a>
 
@@ -2806,30 +1784,17 @@
 
     </section>
 
+    <!-- ABOUT -->
 
-    <!-- =========================================================
-         ABOUT
-    ========================================================= -->
-
-    <section
-      class="section"
-      id="about"
-    >
+    <section class="section" id="about">
 
       <div class="container">
 
         <div class="section-heading">
 
           <div>
-
-            <small>
-              درباره جشنواره
-            </small>
-
-            <h2>
-              آرتیک چیست؟
-            </h2>
-
+            <small>درباره جشنواره</small>
+            <h2>آرتیک چیست؟</h2>
           </div>
 
           <p>
@@ -2840,55 +1805,33 @@
 
         </div>
 
-
         <div class="about-grid">
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-flask"></i>
-
-            <h3>
-              علم و پژوهش
-            </h3>
-
+            <h3>علم و پژوهش</h3>
             <p>
               فضایی برای ارائه ایده‌ها،
               پژوهش‌ها، اختراعات و پروژه‌های علمی.
             </p>
-
           </article>
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-lightbulb"></i>
-
-            <h3>
-              نوآوری
-            </h3>
-
+            <h3>نوآوری</h3>
             <p>
               تبدیل ایده‌های خلاقانه نوجوانان
               به پروژه‌ها و تجربه‌های واقعی.
             </p>
-
           </article>
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-rocket"></i>
-
-            <h3>
-              رشد و کارآفرینی
-            </h3>
-
+            <h3>رشد و کارآفرینی</h3>
             <p>
               ایجاد مسیرهایی برای یادگیری،
               شبکه‌سازی و ورود به تجربه‌های کارآفرینانه.
             </p>
-
           </article>
 
         </div>
@@ -2897,30 +1840,17 @@
 
     </section>
 
+    <!-- FESTIVAL -->
 
-    <!-- =========================================================
-         FESTIVAL
-    ========================================================= -->
-
-    <section
-      class="section"
-      id="festival"
-    >
+    <section class="section" id="festival">
 
       <div class="container">
 
         <div class="section-heading">
 
           <div>
-
-            <small>
-              نخستین دوره · ۱۴۰۵
-            </small>
-
-            <h2>
-              مسیر جشنواره
-            </h2>
-
+            <small>نخستین دوره · ۱۴۰۵</small>
+            <h2>مسیر جشنواره</h2>
           </div>
 
           <p>
@@ -2930,55 +1860,33 @@
 
         </div>
 
-
         <div class="about-grid">
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-file-circle-plus"></i>
-
-            <h3>
-              ۰۱ · ثبت پروژه
-            </h3>
-
+            <h3>۰۱ · ثبت پروژه</h3>
             <p>
               ثبت ایده، پروژه یا توانمندی
               در سامانه آرتیک.
             </p>
-
           </article>
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-ranking-star"></i>
-
-            <h3>
-              ۰۲ · ارزیابی و داوری
-            </h3>
-
+            <h3>۰۲ · ارزیابی و داوری</h3>
             <p>
               بررسی آثار توسط داوران
               و مراحل انتخاب جشنواره.
             </p>
-
           </article>
 
-
           <article class="about-card">
-
             <i class="fa-solid fa-people-group"></i>
-
-            <h3>
-              ۰۳ · شبکه‌سازی
-            </h3>
-
+            <h3>۰۳ · شبکه‌سازی</h3>
             <p>
               ارتباط نوجوانان مستعد
               و شکل‌گیری مسیرهای همکاری.
             </p>
-
           </article>
 
         </div>
@@ -2987,15 +1895,9 @@
 
     </section>
 
+    <!-- CTA -->
 
-    <!-- =========================================================
-         CTA
-    ========================================================= -->
-
-    <section
-      class="container"
-      id="register"
-    >
+    <section class="container" id="register">
 
       <div class="cta">
 
@@ -3010,15 +1912,9 @@
             و وارد مسیر آرتیک شو.
           </p>
 
-          <a
-            href="register.html"
-            class="btn btn-gold"
-          >
-
+          <a href="register.html" class="btn btn-gold">
             ثبت پروژه در آرتیک
-
             <i class="fa-solid fa-arrow-left"></i>
-
           </a>
 
         </div>
@@ -3027,30 +1923,17 @@
 
     </section>
 
+    <!-- NEWS -->
 
-    <!-- =========================================================
-         NEWS
-    ========================================================= -->
-
-    <section
-      class="section"
-      id="news"
-    >
+    <section class="section" id="news">
 
       <div class="container">
 
         <div class="section-heading">
 
           <div>
-
-            <small>
-              رسانه آرتیک
-            </small>
-
-            <h2>
-              اخبار و اطلاعیه‌ها
-            </h2>
-
+            <small>رسانه آرتیک</small>
+            <h2>اخبار و اطلاعیه‌ها</h2>
           </div>
 
           <p>
@@ -3059,44 +1942,25 @@
 
         </div>
 
-
-        <div
-          class="about-grid"
-          id="news-cards"
-        >
-
+        <div class="about-grid" id="news-cards">
           <!-- اخبار Supabase در اینجا قرار می‌گیرند -->
-
         </div>
 
       </div>
 
     </section>
 
+    <!-- RULES / ARTICLES -->
 
-    <!-- =========================================================
-         RULES / ARTICLES
-    ========================================================= -->
-
-    <section
-      class="section"
-      id="articles"
-    >
+    <section class="section" id="articles">
 
       <div class="container">
 
         <div class="section-heading">
 
           <div>
-
-            <small>
-              منابع رسمی
-            </small>
-
-            <h2>
-              مقالات و اسناد
-            </h2>
-
+            <small>منابع رسمی</small>
+            <h2>مقالات و اسناد</h2>
           </div>
 
           <p>
@@ -3106,20 +1970,13 @@
 
         </div>
 
-
         <div class="about-grid">
 
-
-          <article
-            class="about-card"
-            id="rules"
-          >
+          <article class="about-card" id="rules">
 
             <i class="fa-solid fa-book-open"></i>
 
-            <h3>
-              شیوه‌نامه جشنواره
-            </h3>
+            <h3>شیوه‌نامه جشنواره</h3>
 
             <p>
               قوانین، شرایط شرکت، مراحل جشنواره
@@ -3128,23 +1985,17 @@
 
             <br>
 
-            <a
-              href="rules.html"
-              class="btn btn-dark"
-            >
+            <a href="rules.html" class="btn btn-dark">
               مشاهده شیوه‌نامه
             </a>
 
           </article>
 
-
           <article class="about-card">
 
             <i class="fa-solid fa-file-lines"></i>
 
-            <h3>
-              مقالات
-            </h3>
+            <h3>مقالات</h3>
 
             <p>
               مقالات علمی، مهارتی و کارآفرینی
@@ -3153,14 +2004,11 @@
 
           </article>
 
-
           <article class="about-card">
 
             <i class="fa-solid fa-folder-open"></i>
 
-            <h3>
-              مرکز اسناد
-            </h3>
+            <h3>مرکز اسناد</h3>
 
             <p>
               فایل‌ها، فرم‌ها، اطلاعیه‌ها
@@ -3175,27 +2023,19 @@
 
     </section>
 
-
   </main>
 
-
-  <!-- =========================================================
-       FOOTER
-  ========================================================= -->
+  <!-- FOOTER -->
 
   <footer id="contact">
 
     <div class="container">
 
-
       <div class="footer-grid">
-
 
         <div class="footer-brand">
 
-          <strong>
-            ARTIK
-          </strong>
+          <strong>ARTIK</strong>
 
           <p>
             جشنواره ملی علمی، مهارتی و نوآوری
@@ -3208,86 +2048,44 @@
 
         </div>
 
-
         <div class="footer-column">
 
-          <h4>
-            جشنواره
-          </h4>
+          <h4>جشنواره</h4>
 
-          <a href="about.html">
-            درباره آرتیک
-          </a>
-
-          <a href="events.html">
-            ساختار جشنواره
-          </a>
-
-          <a href="register.html">
-            ثبت پروژه
-          </a>
+          <a href="about.html">درباره آرتیک</a>
+          <a href="events.html">ساختار جشنواره</a>
+          <a href="register.html">ثبت پروژه</a>
 
         </div>
 
-
         <div class="footer-column">
 
-          <h4>
-            رسانه
-          </h4>
+          <h4>رسانه</h4>
 
-          <a href="news.html">
-            اخبار
-          </a>
-
-          <a href="articles.html">
-            مقالات
-          </a>
-
-          <!-- GALLERY FIX -->
-          <a href="gallery.html">
-            گالری
-          </a>
-
-          <!-- STORIES FIX -->
-          <a href="stories.html">
-            استوری‌ها
-          </a>
+          <a href="news.html">اخبار</a>
+          <a href="articles.html">مقالات</a>
+          <a href="gallery.html">گالری</a>
+          <a href="stories.html">استوری‌ها</a>
 
         </div>
 
-
         <div class="footer-column">
 
-          <h4>
-            ارتباط
-          </h4>
+          <h4>ارتباط</h4>
 
-          <a href="contact.html">
-            تماس با ما
-          </a>
-
-          <!-- SHOP FIX -->
-          <a href="shop.html">
-            فروشگاه
-          </a>
-
-          <a href="contact.html">
-            دبیرخانه آرتیک
-          </a>
+          <a href="contact.html">تماس با ما</a>
+          <a href="shop.html">فروشگاه</a>
+          <a href="contact.html">دبیرخانه آرتیک</a>
 
         </div>
-
 
       </div>
-
 
       <div class="footer-bottom">
 
         <div>
           © ۱۴۰۵ · تمامی حقوق برای آرتیک محفوظ است.
         </div>
-
 
         <div class="socials">
 
@@ -3315,19 +2113,13 @@
 
   </footer>
 
-
-  <!-- =========================================================
-       SUPABASE
-  ========================================================= -->
+  <!-- SUPABASE -->
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 
-
   <script>
 
-    /* ---------------------------------------------------------
-       SUPABASE CONNECTION
-    --------------------------------------------------------- */
+    /* SUPABASE CONNECTION */
 
     const SUPABASE_URL =
       "https://ujhpakuysakmidyodblf.supabase.co";
@@ -3335,17 +2127,13 @@
     const SUPABASE_PUBLISHABLE_KEY =
       "sb_publishable_ltGxlrdWYnAsOgQoieCGLg_afF769Ns";
 
-
     const supabaseClient =
       window.supabase.createClient(
         SUPABASE_URL,
         SUPABASE_PUBLISHABLE_KEY
       );
 
-
-    /* ---------------------------------------------------------
-       MOBILE MENU
-    --------------------------------------------------------- */
+    /* MOBILE MENU */
 
     function toggleMenu() {
 
@@ -3355,7 +2143,6 @@
       nav.classList.toggle("open");
 
     }
-
 
     document
       .querySelectorAll("#navLinks a")
@@ -3374,10 +2161,7 @@
 
       });
 
-
-    /* ---------------------------------------------------------
-       LOAD NEWS
-    --------------------------------------------------------- */
+    /* LOAD NEWS */
 
     async function loadNews() {
 
@@ -3386,7 +2170,6 @@
 
       const cards =
         document.getElementById("news-cards");
-
 
       const {
         data,
@@ -3410,7 +2193,6 @@
             ascending: false
           }
         );
-
 
       if (error) {
 
@@ -3445,16 +2227,13 @@
 
       }
 
-
       if (!data || data.length === 0) {
 
         list.innerHTML = `
           <div class="news-item">
 
             <div class="news-date">
-              <strong>
-                ARTIK
-              </strong>
+              <strong>ARTIK</strong>
             </div>
 
             <div class="news-text">
@@ -3476,13 +2255,9 @@
 
       }
 
-
-      /* -------------------------------------------------------
-         LATEST NEWS
-      ------------------------------------------------------- */
+      /* LATEST NEWS */
 
       list.innerHTML = "";
-
 
       data
         .slice(0, 5)
@@ -3494,13 +2269,11 @@
           article.className =
             "news-item";
 
-
           const date =
             document.createElement("div");
 
           date.className =
             "news-date";
-
 
           const dateStrong =
             document.createElement("strong");
@@ -3508,11 +2281,9 @@
           dateStrong.textContent =
             "خبر";
 
-
           date.appendChild(
             dateStrong
           );
-
 
           const text =
             document.createElement("div");
@@ -3520,13 +2291,11 @@
           text.className =
             "news-text";
 
-
           const title =
             document.createElement("h4");
 
           title.textContent =
             item.title;
-
 
           const excerpt =
             document.createElement("span");
@@ -3534,10 +2303,8 @@
           excerpt.textContent =
             item.excerpt || "";
 
-
           text.appendChild(title);
           text.appendChild(excerpt);
-
 
           const arrow =
             document.createElement("div");
@@ -3548,23 +2315,17 @@
           arrow.textContent =
             "←";
 
-
           article.appendChild(date);
           article.appendChild(text);
           article.appendChild(arrow);
-
 
           list.appendChild(article);
 
         });
 
-
-      /* -------------------------------------------------------
-         NEWS CARDS
-      ------------------------------------------------------- */
+      /* NEWS CARDS */
 
       cards.innerHTML = "";
-
 
       data
         .slice(0, 3)
@@ -3576,13 +2337,11 @@
           card.className =
             "about-card";
 
-
           const icon =
             document.createElement("i");
 
           icon.className =
             "fa-regular fa-newspaper";
-
 
           const title =
             document.createElement("h3");
@@ -3590,18 +2349,15 @@
           title.textContent =
             item.title;
 
-
           const excerpt =
             document.createElement("p");
 
           excerpt.textContent =
             item.excerpt || "";
 
-
           card.appendChild(icon);
           card.appendChild(title);
           card.appendChild(excerpt);
-
 
           cards.appendChild(card);
 
@@ -3609,16 +2365,12 @@
 
     }
 
-
-    /* ---------------------------------------------------------
-       START
-    --------------------------------------------------------- */
+    /* START */
 
     loadNews();
 
   </script>
 
-
 </body>
 
-  </html>
+</html>
